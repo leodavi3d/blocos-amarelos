@@ -104,7 +104,7 @@ class Bola:
             )
             if retangulo_bola.colliderect(retangulo_blocos):
 
-                self.velocidade_x = self.velocidade_y * -1
+                self.velocidade_y = self.velocidade_y * -1
 
                 blocos.remove(bloco)
 
