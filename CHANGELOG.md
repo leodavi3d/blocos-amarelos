@@ -16,6 +16,10 @@ Todas as alterações relevantes do projeto serão documentadas neste arquivo.
 - Créditos permanentes de autoria durante a gameplay.
 - Identificação acadêmica IFRJ 2026.2.
 - Documentação técnica do projeto.
+- Compatibilidade multiplataforma com asyncio.
+- Exportação Web utilizando Pygbag.
+- Distribuição Windows utilizando PyInstaller.
+- Publicação no GitHub Pages.
 
 ### Changed — Alterado
 

@@ -4,6 +4,12 @@
 
 Projeto acadêmico desenvolvido por **Léo Davi (@leodavi3d)** utilizando Python e Pygame, como parte da disciplina de Programação de Jogos 2D do Curso Superior de Tecnologia em Jogos Digitais do IFRJ — Campus Engenheiro Paulo de Frontin.
 
+## Jogar
+
+- [Jogar online](https://leodavi3d.github.io/blocos-amarelos/)
+- [Download para Windows](https://github.com/leodavi3d/blocos-amarelos/releases/download/v1.0.0/BlocosAmarelos-v1.0.0.exe)
+
+
 ## Gameplay
 
 ![Gameplay](docs/gameplay.gif)
