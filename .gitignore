@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# PyInstaller e Pygbag
+build/
+dist/
+
+# Releases locais
+release/
+*.exe
+*.zip
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Arquivos temporarios
+*.tmp
+*.log
+*.bak
