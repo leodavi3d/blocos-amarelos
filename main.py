@@ -120,6 +120,12 @@ async def main():
             if bola.y - bola.raio > ALTURA:
                 estado = "fim"
 
+            # Game Over caso os blocos alcancem a base
+            for bloco in blocos:
+                if bloco.y + bloco.altura >= player.y:
+                    estado = "fim"
+                    break
+
             if len(blocos) == 0:
                 estado = "vitoria"
 
