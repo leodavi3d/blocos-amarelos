@@ -30,6 +30,9 @@ O jogador controla uma base horizontal e deve rebater a bola para destruir todos
 - Telas de início, vitória e Game Over.
 - Resolução original de 1000 × 600 pixels.
 - Execução a 60 FPS.
+- Física de rebatimento influenciada pelo ponto de impacto.
+- Influência da movimentação dos blocos na trajetória da bola.
+- Condição de derrota por avanço dos blocos.
 
 ## Controles
 
@@ -102,7 +105,7 @@ python main.py
 
 ## Versionamento
 
-**Versão: 1.0.0**
+**Versão: 1.0.1**
 
 Consulte o [CHANGELOG](CHANGELOG.md) para acompanhar o histórico de alterações.
 
