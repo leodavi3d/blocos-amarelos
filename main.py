@@ -109,7 +109,12 @@ async def main():
             bola.VerificarParedes(LARGURA)
             bola.VerificarPlayer(player)
 
-            if bola.VerificarBlocos(blocos):
+            if encostou:
+                velocidade_bloco_x = 0
+            else:
+                velocidade_bloco_x = direcao * velocidade_blocos
+
+            if bola.VerificarBlocos(blocos, velocidade_bloco_x):
                 pontos = pontos + 10
 
             if bola.y - bola.raio > ALTURA:
